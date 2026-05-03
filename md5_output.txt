@@ -1,0 +1,5 @@
+VM check detail: CPUID vendor=1, MAC OUI=1
+Hypervisor vendor: Microsoft Hv
+Microsoft hypervisor detected - allowing (WSL2/Docker/WHP)
+DEBUG: Estimated function size = 58 bytes
+DEBUG: Zone start = 00912E90, end = 00912ECA, length = 58 bytes
